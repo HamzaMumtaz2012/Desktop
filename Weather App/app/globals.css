@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+#background{
+    background-image: url('/59271.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+#background div {
+    color: white;
+}
+
+#background2{
+    background-image: url('/5135289.jpg');
+    background-size: cover;
+    background-position: center;
+}
